@@ -1,0 +1,4 @@
+-- Name your imported table records. Create each measure separately.
+Revenue = SUM(records[revenue])
+Profit = SUM(records[profit])
+Margin = DIVIDE([Profit],[Revenue])
